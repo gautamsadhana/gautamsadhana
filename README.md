@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+I am **Sadhana Gautam**. I am an electronics engineering undergraduate, at [IOE, Purwanchal Campus](https://www.ioepc.edu.np/).
 <!--
 **gautamsadhana/gautamsadhana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
